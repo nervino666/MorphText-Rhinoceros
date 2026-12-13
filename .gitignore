@@ -1,0 +1,9 @@
+# Si pubblicano solo installatore, pacchetto, guida e immagini.
+src/
+SolidCraft/
+Crea_MorphText_yak.bat
+*.zip
+# pacchetti: solo quello della versione attuale (aggiunto con git add -f)
+*.yak
+Thumbs.db
+desktop.ini
