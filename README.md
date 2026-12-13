@@ -1,4 +1,4 @@
-# MorphText per Rhino
+# MorphText per Rhinoceros
 
 Scritte 3D con **effetto morphing** per Rhinoceros: un oggetto solo che, guardato da lati
 diversi, mostra parole diverse.
@@ -11,6 +11,7 @@ La scritta poggia su una base raccordata ed è pronta per la stampa 3D: come sol
 oppure con le lettere separate, da incastrare nella base.
 
 Autore: Nervino666 · Licenza: [Apache 2.0](LICENSE) · Compatibile con **Rhino 7, 8 e 9** per Windows.
+Esiste anche la versione per SolidCraft: [MorphText-SolidCraft](https://github.com/Nervino666/MorphText-SolidCraft).
 
 ![Scritta morphing PROVA / GIOCO](immagini/morphtext-iso.png)
 
@@ -86,7 +87,7 @@ Se accetti, MorphText scarica il pacchetto `.yak` dell'ultima release, lo instal
 riapre la finestra con la nuova versione, senza chiudere Rhino.
 
 Il controllo legge solo la pagina pubblica delle release di questo progetto
-(`api.github.com/repos/Nervino666/MorphText/releases/latest`) e non invia dati personali.
+(`api.github.com/repos/Nervino666/MorphText-Rhinoceros/releases/latest`) e non invia dati personali.
 
 Se l'aggiornamento online non riesce, ad esempio per un firewall aziendale, scarica la nuova
 versione dalla pagina **Releases** e ripeti l'installazione con il file `.bat`: le versioni
@@ -161,6 +162,10 @@ lettera si stampa nella posizione migliore, anche con colori diversi dalla base.
   sovrapposte, così da quella vista si legge una lettera sola.
 - Con **tre testi** usa parole con lo stesso numero di lettere e un po' di *Ingrossa tratto*,
   altrimenti l'intersezione delle tre lettere lascia poco materiale e le lettere si spezzano.
+- Con **tre testi** le lettere **strette** (I, J, 1, !) tagliano le lettere delle altre viste nella
+  stessa posizione: per esempio dall'alto una E sopra la I di un'altra parola diventa una lineetta.
+  MorphText lo segnala; usa il font **Courier New**, la cui I ha le grazie larghe, oppure cambia
+  parola.
 
 | Tre testi: SOLE / MARE / LUNA | Vista Superiore: LUNA |
 |---|---|
