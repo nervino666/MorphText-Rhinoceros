@@ -10,7 +10,7 @@ diversi, mostra parole diverse.
 La scritta poggia su una base raccordata ed è pronta per la stampa 3D: come solido unico
 oppure con le lettere separate, da incastrare nella base.
 
-Autore: Nervino666 · Licenza: [Apache 2.0](LICENSE) · Compatibile con **Rhino 7, 8 e 9** per Windows.
+Autore: Nervino666 · Licenza: [Apache 2.0](LICENSE) · Compatibile con **Rhino 8 e 9** per Windows.
 Esiste anche la versione per SolidCraft: [MorphText-SolidCraft](https://github.com/Nervino666/MorphText-SolidCraft).
 
 ![Scritta morphing PROVA / GIOCO](immagini/morphtext-iso.png)

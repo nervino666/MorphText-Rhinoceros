@@ -8,7 +8,7 @@ exit /b
 param([string]$Cartella, [string]$Forza)
 $ErrorActionPreference = 'Continue'
 Write-Host '============================================================' -ForegroundColor Cyan
-Write-Host '  Installazione automatica MorphText per Rhino 7, 8 e 9' -ForegroundColor Cyan
+Write-Host '  Installazione automatica MorphText per Rhino 8 e 9' -ForegroundColor Cyan
 Write-Host '============================================================' -ForegroundColor Cyan
 Write-Host ''
 
@@ -76,7 +76,7 @@ Write-Host ("Installazioni di Rhino trovate: {0}" -f $trovati.Count)
 $i = 0
 foreach ($t in $trovati) {
     $i++
-    $nota = if ($t.Major -ge 7) { 'compatibile' } else { 'NON compatibile: serve Rhino 7 o successivo' }
+    $nota = if ($t.Major -ge 8) { 'compatibile' } else { 'NON compatibile: serve Rhino 8 o successivo' }
     Write-Host ("  {0}) Rhino {1} ({2})  {3}  [{4}]" -f $i, $t.Major, $t.Versione, $t.Dir, $nota)
 }
 Write-Host ''
@@ -95,7 +95,7 @@ while (-not $scelta) {
     }
 }
 if ($scelta.Major -lt 7) {
-    Write-Host ("[ATTENZIONE] Il pacchetto serve Rhino 7 o successivo, hai scelto Rhino {0}: Yak potrebbe rifiutarlo." -f $scelta.Major) -ForegroundColor Yellow
+    Write-Host ("[ATTENZIONE] Il pacchetto serve Rhino 8 o successivo, hai scelto Rhino {0}: Yak potrebbe rifiutarlo." -f $scelta.Major) -ForegroundColor Yellow
     $c = Read-Host 'Continuare comunque? [S/N]'
     if ($c -notmatch '^[sSyY]') { Write-Host 'Annullato.'; return }
 }
