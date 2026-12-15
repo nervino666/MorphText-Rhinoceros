@@ -112,6 +112,8 @@ lavora in Rhino.
    **Testo 3** (vista Superiore).
 2. Scegli **font** e misure.
 3. Premi **Anteprima** per vedere il risultato in blu, poi cambia i valori e ripremi finché va bene.
+   Una **barra di avanzamento con la percentuale** mostra a che punto è il calcolo (forme delle
+   lettere, intersezioni, base, incastri).
 4. Premi **OK** per creare il modello: lettere e base finiscono nei layer *MorphText_Lettere* e
    *MorphText_Base*, raggruppate.
 5. Controlla dalle viste **Frontale**, **Destra** e, se hai usato il Testo 3, **Superiore**.
