@@ -43,7 +43,10 @@ Estrai lo zip in una cartella qualsiasi: i due file devono restare **nella stess
 1. **Salva il lavoro aperto in Rhino.** L'installazione chiude Rhino se è aperto, perché un
    plug-in non si può aggiornare mentre è in uso. Se ci sono file non salvati, Rhino chiede se
    salvarli.
-2. Fai **doppio clic su `Installa_MorphText.bat`**.
+2. **Esegui `Installa_MorphText.bat` come amministratore**: clic **con il tasto destro** sul file
+   e scegli **Esegui come amministratore**. Un doppio clic normale può non bastare: senza i
+   permessi di amministratore Windows non lascia chiudere un Rhino avviato come amministratore e
+   può impedire di scrivere nelle cartelle di Rhino.
 3. Se Windows mostra l'avviso "Windows ha protetto il PC", premi **Ulteriori informazioni ›
    Esegui comunque**. Il file è uno script di testo leggibile con il Blocco note.
 4. Se sul computer ci sono più versioni di Rhino, il programma le elenca e chiede quale usare:
@@ -59,7 +62,7 @@ Che cosa fa il file .bat:
 - crea l'avviatore, il menu e la barra degli strumenti **MorphText**.
 
 Se Rhino è installato in una cartella insolita e non viene trovato, avvia il file da un prompt dei
-comandi indicando la cartella `System` di Rhino:
+comandi **aperto come amministratore**, indicando la cartella `System` di Rhino:
 
 ```bat
 Installa_MorphText.bat "D:\Programmi\Rhino 8\System"
@@ -90,7 +93,8 @@ Il controllo legge solo la pagina pubblica delle release di questo progetto
 (`api.github.com/repos/Nervino666/MorphText-Rhinoceros/releases/latest`) e non invia dati personali.
 
 Se l'aggiornamento online non riesce, ad esempio per un firewall aziendale, scarica la nuova
-versione dalla pagina **Releases** e ripeti l'installazione con il file `.bat`: le versioni
+versione dalla pagina **Releases** e ripeti l'installazione con il file `.bat` (tasto destro ›
+**Esegui come amministratore**): le versioni
 precedenti vengono rimosse da sole.
 
 ### Disinstallare
